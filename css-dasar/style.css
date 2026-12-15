@@ -1,0 +1,30 @@
+
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+#utama {
+    color: green;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.judul {
+    color: red;
+    font-style: italic;
+}
+
+p {
+    color: blue;
+    font-size: 16px;
+}
+
+.box {
+    width: 250px;
+    background-color: white;
+    color: black;
+    padding: 20px;
+    border: 2px solid black;
+    margin: 15px 0;
+}

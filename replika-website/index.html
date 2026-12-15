@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RuangSMK - Platform Digital Ekosistem SMK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-wrapper">
+            <a href="#" class="logo">Ruang<span>SMK</span></a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#beranda">Beranda</a>
+                <a href="#fitur">Fitur Unggulan</a>
+                <a href="#program">Program SMK</a>
+                <a href="#tentang">Tentang</a>
+                <button class="btn-login" id="btnLogin">Masuk</button>
+            </nav>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </div>
+    </header>
+
+    <section class="hero" id="beranda">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <span class="badge">Ekosistem Digital Pendidikan Vokasi</span>
+                <h1>Solusi Terpadu untuk Siswa, Guru, dan Industri SMK</h1>
+                <p>
+                    RuangSMK membantu sekolah menengah kejuruan mengelola pembelajaran berbasis proyek, 
+                    penempatan Praktik Kerja Lapangan (PKL), dan kesiapan kerja lulusan secara modern.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#fitur" class="btn-primary">Jelajahi Fitur</a>
+                    <a href="#program" class="btn-secondary">Lihat Program</a>
+                </div>
+            </div>
+            <div class="hero-card">
+                <h3>Statistik RuangSMK</h3>
+                <div class="stat-grid">
+                    <div class="stat-item">
+                        <h4>150+</h4>
+                        <p>SMK Mitra</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4>12.000+</h4>
+                        <p>Siswa Aktif</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4>300+</h4>
+                        <p>Mitra Industri</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4>95%</h4>
+                        <p>Kesiapan Kerja</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="fitur">
+        <div class="container">
+            <div class="section-header">
+                <h2>Fitur Unggulan RuangSMK</h2>
+                <p>Dirancang khusus untuk mendukung kebutuhan kurikulum dan operasional SMK</p>
+            </div>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Manajemen PKL</h3>
+                    <p>Monitoring jurnal harian, absensi, dan penilaian siswa PKL secara real-time antara sekolah dan industri.</p>
+                </div>
+                <div class="card">
+                    <h3>Kelas Industri &amp; LMS</h3>
+                    <p>Materi pembelajaran terstruktur yang disusun bersama praktisi industri sesuai kompetensi keahlian.</p>
+                </div>
+                <div class="card">
+                    <h3>Portofolio Digital Siswa</h3>
+                    <p>Rekam jejak proyek dan sertifikasi kompetensi siswa untuk mempermudah rekrutmen kerja.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-light" id="program">
+        <div class="container">
+            <div class="section-header">
+                <h2>Bidang Keahlian Didukung</h2>
+                <p>Mendukung berbagai konsentrasi keahlian di Sekolah Menengah Kejuruan</p>
+            </div>
+            <div class="program-list">
+                <div class="program-item">Pengembangan Perangkat Lunak &amp; Gim (PPLG)</div>
+                <div class="program-item">Teknik Jaringan Komputer &amp; Telekomunikasi (TJKT)</div>
+                <div class="program-item">Desain Komunikasi Visual (DKV)</div>
+                <div class="program-item">Akuntansi &amp; Keuangan Lembaga (AKL)</div>
+                <div class="program-item">Manajemen Perkantoran &amp; Layanan Bisnis (MPLB)</div>
+                <div class="program-item">Teknik Otomotif &amp; Mesin</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta" id="tentang">
+        <div class="container cta-box">
+            <h2>Siap Mengakselerasi Digitalisasi SMK Anda?</h2>
+            <p>Bergabung bersama ratusan sekolah dan mitra industri di ekosistem RuangSMK.</p>
+            <button class="btn-primary" id="btnDaftar">Daftar Sekarang</button>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Replika Statis RuangSMK - Dibuat oleh Nadhif Nur Ikhsan (XII PPLG 2)</p>
+        </div>
+    </footer>
+
+    <div class="modal" id="infoModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h3 id="modalTitle">Masuk ke RuangSMK</h3>
+            <p id="modalDesc">Ini adalah simulasi tampilan statis halaman login/pendaftaran RuangSMK.</p>
+            <form id="modalForm">
+                <input type="text" placeholder="NISN / Email Sekolah" required>
+                <input type="password" placeholder="Kata Sandi" required>
+                <button type="submit" class="btn-primary full-width">Lanjutkan</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
