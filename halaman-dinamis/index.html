@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Dinamis &amp; Review - Nadhif Nur Ikhsan</title>
+</head>
+<body>
+
+    <h1>Halaman Dinamis (Fetch API + DOM + Logika)</h1>
+
+    <section>
+        <h2>1. Cek Status Nilai (Logika if / else)</h2>
+        <input type="number" id="inputNilai" placeholder="Masukkan nilai (0 - 100)">
+        <button id="btnCekNilai">Cek Hasil</button>
+        <p id="hasilNilai">Hasil akan muncul di sini.</p>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>2. Daftar Pengguna dari API (fetch)</h2>
+        <input type="text" id="inputCari" placeholder="Cari nama pengguna...">
+        <button id="btnMuatData">Muat / Segarkan Data</button>
+        <p id="statusData">Klik "Muat / Segarkan Data" untuk mengambil data.</p>
+        <ul id="daftarPengguna"></ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
